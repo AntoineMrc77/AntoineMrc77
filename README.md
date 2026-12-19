@@ -1,16 +1,26 @@
-## Hi there 👋
+# Bonjour, moi c'est [Antoine Mercier] 
 
-<!--
-**AntoineMrc77/AntoineMrc77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiant en **BUT Informatique**
 
-Here are some ideas to get you started:
+## 🛠️ Technologies et outils
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Langages de programmation**
+- Java
+- C89
+- PHP
+- SQL / PL-SQL
+- HTML / CSS
+
+**Outils et méthodes**
+- Git
+- GitHub
+- UML
+
+## Mes projets
+
+Retrouvez ici mes différents projets réalisés dans le cadre de mes études.
+
+- Projets de programmation
+- Développement web
+- Gestion et manipulation de bases de données
+- Conception et modélisation logicielle
